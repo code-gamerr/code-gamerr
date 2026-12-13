@@ -1,216 +1,136 @@
-````markdown
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,50:0d1117,100:00ff88&text=ARNAV%20SINGH&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Founder%20%7C%20Builder%20%7C%20Open%20Source&descAlignY=55&descSize=18"/>
+<img src="./assets/hero.svg" width="100%" alt="Arnav Singh — engineer, founder, open-source builder" />
 
-### `> building things that should exist.`
+<br />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=700&color=00FF88&center=true&vCenter=true&width=750&lines=Founder+%40+MedMX+Labs;Building+Bound.;AI+%2F+Systems+%2F+Security;Open+Source+%26+Developer+Infrastructure;Build.+Break.+Learn.+Ship.)](https://git.io/typing-svg)
+**Curiosity has a terrible sleep schedule. So do I.**
 
-<br/>
+<br />
 
-<img src="https://komarev.com/ghpvc/?username=code-gamerr&label=PROFILE+VIEWS&color=00ff88&style=for-the-badge"/>
+<a href="https://github.com/code-gamerr"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:singharnav7763809@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
----
+<br />
 
-## `> whoami`
+## Hey. I'm Arnav.
 
-```yaml
-name: Arnav Singh
-location: Bengaluru, India
-role: Founder @ MedMX Labs
-building: Bound
-interests:
-  - AI
-  - Systems
-  - Security
-  - Open Source
-  - Developer Infrastructure
-status: shipping...
-```
+An engineer, founder at **MedMX Labs**, and open-source enthusiast based in **Bengaluru, India**.
 
-I build things from **"what if?" → prototype → production.**
+I like building from scratch, understanding what happens under the hood, and wandering into technical rabbit holes that weren't on the schedule. My interests tend to meet somewhere between **systems engineering, security, infrastructure, and AI**.
 
-Mostly working around **AI, backend infrastructure, security, developer tooling and systems** — plus whatever rabbit hole looks interesting at 3 AM.
+I'm not particularly loyal to one framework. I'm loyal to the feeling of making something difficult finally work.
 
-```bash
-arnav@medmx:~$ cat mission.txt
-Build useful things.
-Break assumptions.
-Learn fast.
-Ship faster.
-```
-
----
-
-## `> ls ~/currently-building`
+<br />
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🔐 Bound
+**01 / BREAK THINGS DOWN**
 
-**Making business actions match human intent.**
-
-A verification layer that checks whether an action a business is about to execute actually matches what the customer approved.
-
-`verification` `infra` `security` `B2B`
+Understand the internals. Read the logs. Find the edge case nobody thought about.
 
 </td>
+<td width="33%" valign="top">
 
-<td width="50%" valign="top">
+**02 / BUILD THINGS UP**
 
-### 🧪 MedMX Labs
+Turn an interesting idea into code, then into something somebody can actually use.
 
-**Ideas → Experiments → Products**
+</td>
+<td width="33%" valign="top">
 
-Building infrastructure and software around difficult real-world problems.
+**03 / KEEP EXPLORING**
 
-`startup` `AI` `systems` `R&D`
+Contribute, experiment, learn in public. Repeat until the next obsession arrives.
 
 </td>
 </tr>
 </table>
 
----
+<br />
 
-## `> systemctl status arnav`
+## The things that keep me curious
 
-```text
-● arnav.service - Builder / Founder / Engineer
+| Domain | What pulls me in |
+| :-- | :-- |
+| **Systems & infrastructure** | Reliability, concurrency, backends, distributed systems, low-level internals. |
+| **Security** | Threat models, defensive engineering, trust, and why assumptions fail. |
+| **AI & automation** | Agents, practical machine learning, and tools that make complex work simpler. |
+| **Open source** | Learning from other engineers and making useful software together. |
+| **The wildcards** | Hackathons, strange side quests, and ideas that start with “what if…”. |
 
-     Loaded: loaded
-     Active: active (running)
-     Status: "probably building something"
+<br />
 
-     Tasks: ∞
-    Memory: too many ideas
-       CPU: ████████████████████ 100%
-
-     ┌─────────────────────────────────────────┐
-     │ AI / AGENTS       █████████████████░░░  │
-     │ BACKEND           ███████████████████░  │
-     │ SYSTEMS           ██████████████████░░  │
-     │ SECURITY          ████████████████░░░░  │
-     │ OPEN SOURCE       ██████████████████░░  │
-     │ RANDOM 3AM IDEAS  ████████████████████  │
-     └─────────────────────────────────────────┘
-```
-
----
-
-## `> ./stack --list`
+## Tools on my desk
 
 <div align="center">
 
-### Languages
+<img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,java,react,nodejs,postgres,redis,docker,linux,git,github,aws,azure&perline=8&theme=dark" alt="Technologies and tools" />
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,java&theme=dark"/>
+<br /><br />
 
-<br/><br/>
-
-### Backend & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis,docker,aws,azure&theme=dark"/>
-
-<br/><br/>
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind&theme=dark"/>
-
-<br/><br/>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,cloudflare&theme=dark"/>
+<sub>Tools are temporary. Fundamentals and curiosity scale.</sub>
 
 </div>
 
----
+<br />
 
-## `> git stats --arnav`
+## GitHub after dark
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=code-gamerr&show_icons=true&theme=transparent"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=code-gamerr&show_icons=true&theme=transparent&hide_border=true" alt="Arnav's GitHub statistics" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api/streak?username=code-gamerr&theme=transparent&hide_border=true" alt="Arnav's GitHub streak" height="165" />
 
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api/streak?username=code-gamerr&theme=transparent"/>
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/code-gamerr/code-gamerr/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/code-gamerr/code-gamerr/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/code-gamerr/code-gamerr/output/pacman-contribution-graph-dark.svg" />
+</picture>
 
 </div>
 
+<br />
+
+<details>
+<summary><b>One more thing ↗</b></summary>
+
+<br />
+
+> The best ideas usually arrive at the worst possible time.
+>
+> The worst ideas? Sometimes those turn into the best experiments.
+
+If you stumbled onto this page because of an issue, pull request, or an oddly specific repository: **hey, glad you're here.**
+
+</details>
+
+<br />
+
 ---
-
-## `> ./contributions --visualize`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/code-gamerr/code-gamerr/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/code-gamerr/code-gamerr/output/pacman-contribution-graph.svg">
-    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/code-gamerr/code-gamerr/output/pacman-contribution-graph-dark.svg">
-  </picture>
-</p>
-
----
-
-## `> cat /etc/arnav/philosophy`
 
 <div align="center">
 
-### BUILD → BREAK → LEARN → SHIP → REPEAT
+### Keep asking better questions. Keep making things.
 
-```text
-while (alive) {
-    build();
-    experiment();
-    learn();
-    ship();
-}
-```
+**Less perfection theatre. More curiosity, craftsmanship, and commits.**
 
-**Most interesting things start with:**
+<br />
 
-*"this might be stupid, but..."*
+<a href="mailto:singharnav7763809@gmail.com">**Say hello**</a> &nbsp; · &nbsp; <a href="https://github.com/code-gamerr?tab=repositories">**Explore my repositories**</a>
 
-</div>
+<br /><br />
 
----
+<sub>ARNAV SINGH &nbsp; / &nbsp; BENGALURU &nbsp; / &nbsp; ALWAYS A WORK IN PROGRESS</sub>
 
-## `> ping arnav`
+<br /><br />
 
-<div align="center">
-
-### Building something interesting?
-
-**Let's talk.**
-
-<a href="https://github.com/code-gamerr">
-<img src="https://img.shields.io/badge/GitHub-code--gamerr-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-```text
-┌──[arnav@medmx]─[~/future]
-│
-└─$ ./build_the_future.sh
-
-[████████████████████████████████] 100%
-
-✓ idea
-✓ prototype
-✓ broke it
-✓ fixed it
-✓ shipped it
-
-> next idea loading...
-█
-```
+<img src="https://komarev.com/ghpvc/?username=code-gamerr&label=visits+to+this+corner+of+the+internet&color=55516f&style=flat" alt="Profile visits" />
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:000000,50:0d1117,100:00ff88&section=footer"/>
-````
