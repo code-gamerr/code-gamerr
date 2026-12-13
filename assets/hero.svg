@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="Arnav Singh, founder and engineer. Build what should exist.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0E101A"/><stop offset=".6" stop-color="#0B0D14"/><stop offset="1" stop-color="#151126"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#7962FF" stop-opacity=".52"/><stop offset=".5" stop-color="#7161D9" stop-opacity=".14"/><stop offset="1" stop-color="#161322" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#B6A7FF"/><stop offset="1" stop-color="#76F1DB"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M 30 0 L 0 0 0 30" fill="none" stroke="#B9B5E7" stroke-opacity=".075" stroke-width="1"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="29"/></filter>
+  </defs>
+  <rect width="1200" height="500" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="498" rx="25" fill="none" stroke="#53506A" stroke-opacity=".4"/>
+  <rect x="0" y="0" width="1200" height="500" rx="26" fill="url(#grid)"/>
+  <circle cx="974" cy="235" r="285" fill="url(#halo)"/>
+  <g opacity=".6"><path d="M 52 90 H 1148" stroke="#38374D"/><path d="M 52 424 H 1148" stroke="#38374D"/></g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <circle cx="63" cy="48" r="5" fill="#B5A3FF"/><circle cx="80" cy="48" r="5" fill="#716AF5"/><circle cx="97" cy="48" r="5" fill="#3A3853"/>
+    <text x="128" y="54" font-size="14" font-weight="700" letter-spacing="3" fill="#CFCADE">CODE-GAMERR / PERSONAL SPACE</text>
+    <text x="1148" y="54" font-size="14" font-weight="700" text-anchor="end" letter-spacing="2" fill="#A5A1BB">BLR · INDIA  /  001</text>
+    <text x="54" y="152" font-size="17" font-weight="700" letter-spacing="5" fill="#AF9FFF">HEY, I'M</text>
+    <text x="48" y="262" font-size="102" font-weight="800" letter-spacing="-7" fill="#F4F2FF">ARNAV</text>
+    <text x="48" y="358" font-size="102" font-weight="800" letter-spacing="-7" fill="#F4F2FF">SINGH<tspan fill="#AE96FF">.</tspan></text>
+    <text x="55" y="402" font-size="21" fill="#B9B8CE">I turn weird ideas into working systems.</text>
+    <text x="56" y="457" font-size="14" font-weight="700" letter-spacing="2" fill="#8F8CA9">FOUNDER  /  ENGINEER  /  OPEN SOURCE</text>
+  </g>
+  <g transform="translate(950 239)">
+    <circle r="181" fill="none" stroke="#756CC2" stroke-opacity=".25" stroke-width="1"/>
+    <circle r="143" fill="none" stroke="#9990ED" stroke-opacity=".3" stroke-width="1"/>
+    <circle r="110" fill="none" stroke="#A89CFF" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 11"/>
+    <circle r="72" fill="none" stroke="#BCACFF" stroke-opacity=".6" stroke-width="1"/>
+    <circle r="32" fill="#A48EFF" opacity=".18"/>
+    <circle r="8" fill="#B3FFDF"/>
+    <path d="M -190 0 H 190 M 0 -190 V 190" stroke="#8379CC" stroke-opacity=".18"/>
+    <path d="M -90 87 Q 0 -150 127 -42" stroke="url(#line)" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-90" cy="87" r="6" fill="#C2AEFF"/><circle cx="127" cy="-42" r="6" fill="#85F1D9"/>
+    <path d="M 141 -143 L 159 -161 L 203 -161" stroke="#8E85CD" stroke-width="1" fill="none"/>
+    <text x="208" y="-157" fill="#BFB5FF" font-family="DejaVu Sans,Arial" font-size="13" font-weight="700" letter-spacing="1" text-anchor="end">BUILD</text>
+    <path d="M -145 118 L -170 145 L -200 145" stroke="#8E85CD" stroke-width="1" fill="none"/>
+  </g>
+  <rect x="757" y="416" width="390" height="50" rx="10" fill="#1B1B2A" stroke="#514D75"/>
+  <circle cx="781" cy="441" r="6" fill="#B4FFCF"/>
+  <text x="798" y="446" font-family="DejaVu Sans,Arial" font-size="15" font-weight="700" letter-spacing="1" fill="#E9E6F5">ALWAYS IN BUILD MODE</text>
+</svg>
