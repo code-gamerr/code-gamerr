@@ -17,7 +17,7 @@
 
 ## Hey. I'm Arnav.
 
-An engineer, founder at **MedMX Labs**, and open-source enthusiast based in **Bengaluru, India**.
+An engineer, founder at **MedMX Labs**, and open-source contributor based in **Bengaluru, India**.
 
 I like building from scratch, understanding what happens under the hood, and wandering into technical rabbit holes that weren't on the schedule. My interests tend to meet somewhere between **systems engineering, security, infrastructure, and AI**.
 
